@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quotex Advanced Signals</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="wrap">
+<header><div><p class="eyebrow">TRADING ANALYTICS</p><h1>Quotex <span>Advanced</span></h1><p class="muted">Multi-strategy market analysis dashboard</p></div><div class="pill">DEMO MODE</div></header>
+<section class="hero"><div><p class="muted">LATEST ANALYSIS</p><div id="signal" class="signal">WAITING</div><p id="note" class="muted">Load demo candles or paste your own OHLC data.</p></div><div class="confidence"><strong id="confidence">—</strong><span>Strategy agreement</span></div></section>
+<section class="grid">
+<div class="card"><h2>Strategy votes</h2><div id="votes" class="rows"><p class="muted">No analysis yet</p></div></div>
+<div class="card"><h2>Indicators</h2><div id="indicators" class="rows"><p class="muted">No data yet</p></div></div>
+</section>
+<section class="card"><h2>Market data (OHLC JSON)</h2><p class="muted">Paste an array of at least 55 candles with open, high, low and close fields.</p>
+<textarea id="data" spellcheck="false" placeholder='[{"open":1.1,"high":1.2,"low":1.0,"close":1.15}, ...]'></textarea>
+<div class="actions"><button id="demo">Load demo data</button><button id="analyze" class="primary">Analyze market</button></div><p id="error" class="error"></p>
+</section>
+<footer>For education and testing only. Signals can be wrong. No live Quotex connection or trade execution is included.</footer>
+</main><script src="/static/app.js"></script></body></html>
